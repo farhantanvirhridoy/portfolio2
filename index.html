@@ -1,0 +1,894 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Portfolio - Modern & Interactive</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="assets/style.css" />
+    
+  </head>
+  <body>
+    <!-- Navbar -->
+    <nav
+      class="fixed top-0 w-full z-50 backdrop-blur-lg bg-opacity-90"
+      style="background-color: var(--bg-primary)"
+    >
+      <div class="container mx-auto px-6 py-4">
+        <div class="flex justify-between items-center">
+          <div class="text-2xl font-bold gradient-text">Portfolio</div>
+          <div class="hidden md:flex space-x-8">
+            <a
+              href="#home"
+              class="nav-link hover:text-blue-500 transition-colors"
+              >Home</a
+            >
+            <a
+              href="#about"
+              class="nav-link hover:text-blue-500 transition-colors"
+              >About</a
+            >
+            <a
+              href="#experience"
+              class="nav-link hover:text-blue-500 transition-colors"
+              >Experience</a
+            >
+            <a
+              href="#education"
+              class="nav-link hover:text-blue-500 transition-colors"
+              >Education</a
+            >
+            <a
+              href="#projects"
+              class="nav-link hover:text-blue-500 transition-colors"
+              >Projects</a
+            >
+            <a
+              href="#skills"
+              class="nav-link hover:text-blue-500 transition-colors"
+              >Skills</a
+            >
+            <a
+              href="#contact"
+              class="nav-link hover:text-blue-500 transition-colors"
+              >Contact</a
+            >
+          </div>
+          <div class="flex items-center space-x-4">
+            <!-- Dark mode toggle -->
+            <button
+              id="theme-toggle"
+              class="p-2 rounded-full hover:bg-gray-200 dark:hover:bg-gray-700 transition-colors"
+            >
+              <i class="fas fa-moon text-xl"></i>
+            </button>
+            <!-- Mobile menu toggle -->
+            <button id="mobile-menu-toggle" class="md:hidden p-2">
+              <i class="fas fa-bars text-xl"></i>
+            </button>
+          </div>
+        </div>
+        <!-- Mobile menu -->
+        <div id="mobile-menu" class="hidden md:hidden mt-4 space-y-2">
+          <a
+            href="#home"
+            class="block py-2 hover:text-blue-500 transition-colors"
+            >Home</a
+          >
+          <a
+            href="#about"
+            class="block py-2 hover:text-blue-500 transition-colors"
+            >About</a
+          >
+          <a
+            href="#experience"
+            class="block py-2 hover:text-blue-500 transition-colors"
+            >Experience</a
+          >
+          <a
+            href="#education"
+            class="block py-2 hover:text-blue-500 transition-colors"
+            >Education</a
+          >
+          <a
+            href="#projects"
+            class="block py-2 hover:text-blue-500 transition-colors"
+            >Projects</a
+          >
+          <a
+            href="#skills"
+            class="block py-2 hover:text-blue-500 transition-colors"
+            >Skills</a
+          >
+          <a
+            href="#contact"
+            class="block py-2 hover:text-blue-500 transition-colors"
+            >Contact</a
+          >
+        </div>
+      </div>
+    </nav>
+
+    <!-- Home Section -->
+    <section
+      id="home"
+      class="min-h-screen flex items-center justify-center pt-16"
+    >
+      <div class="container mx-auto px-6">
+        <div class="grid md:grid-cols-2 gap-12 items-center">
+          <div class="animate-fadeInUp">
+            <h1 class="text-5xl md:text-6xl font-bold mb-4">
+              Hi, I'm <span class="gradient-text">John Doe</span>
+            </h1>
+            <h2
+              class="text-2xl md:text-3xl mb-6"
+              style="color: var(--text-secondary)"
+            >
+              I'm a
+              <span class="typing-text" id="typing-text"
+                >Full Stack Developer</span
+              >
+            </h2>
+            <p class="text-lg mb-8" style="color: var(--text-secondary)">
+              Passionate about creating innovative web solutions and bringing
+              ideas to life through code.
+            </p>
+            <div class="flex space-x-4">
+              <a
+                href="#contact"
+                class="px-8 py-3 bg-blue-500 text-white rounded-full hover:bg-blue-600 transition-all transform hover:scale-105"
+              >
+                Get In Touch
+              </a>
+              <a
+                href="#projects"
+                class="px-8 py-3 border-2 border-blue-500 text-blue-500 rounded-full hover:bg-blue-500 hover:text-white transition-all transform hover:scale-105"
+              >
+                View Projects
+              </a>
+            </div>
+            <div class="flex space-x-4 mt-8">
+              <a href="#" class="text-2xl hover:text-blue-500 transition-colors"
+                ><i class="fab fa-github"></i
+              ></a>
+              <a href="#" class="text-2xl hover:text-blue-500 transition-colors"
+                ><i class="fab fa-linkedin"></i
+              ></a>
+              <a href="#" class="text-2xl hover:text-blue-500 transition-colors"
+                ><i class="fab fa-twitter"></i
+              ></a>
+              <a href="#" class="text-2xl hover:text-blue-500 transition-colors"
+                ><i class="fab fa-instagram"></i
+              ></a>
+            </div>
+          </div>
+          <div class="animate-float">
+            <img
+              src="https://picsum.photos/seed/profile/500/500"
+              alt="Profile"
+              class="rounded-full mx-auto shadow-2xl"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Me Section -->
+    <section
+      id="about"
+      class="py-20"
+      style="background-color: var(--bg-secondary)"
+    >
+      <div class="container mx-auto px-6">
+        <h2 class="text-4xl font-bold text-center mb-12 reveal">About Me</h2>
+        <div class="grid md:grid-cols-2 gap-12 items-center">
+          <div class="reveal">
+            <img
+              src="https://picsum.photos/seed/about/600/400"
+              alt="About"
+              class="rounded-lg shadow-xl"
+            />
+          </div>
+          <div class="reveal">
+            <h3 class="text-2xl font-bold mb-4">
+              Passionate Developer & Creative Thinker
+            </h3>
+            <p class="mb-4" style="color: var(--text-secondary)">
+              I'm a full-stack developer with over 5 years of experience in
+              creating web applications. I specialize in modern JavaScript
+              frameworks and have a passion for clean, efficient code.
+            </p>
+            <p class="mb-6" style="color: var(--text-secondary)">
+              My journey in tech started with a curiosity about how things work
+              on the internet, and it has evolved into a career where I get to
+              solve complex problems and build amazing products.
+            </p>
+            <div class="grid grid-cols-2 gap-4">
+              <div>
+                <p class="font-semibold">Name:</p>
+                <p style="color: var(--text-secondary)">John Doe</p>
+              </div>
+              <div>
+                <p class="font-semibold">Email:</p>
+                <p style="color: var(--text-secondary)">john@example.com</p>
+              </div>
+              <div>
+                <p class="font-semibold">Location:</p>
+                <p style="color: var(--text-secondary)">San Francisco, CA</p>
+              </div>
+              <div>
+                <p class="font-semibold">Experience:</p>
+                <p style="color: var(--text-secondary)">5+ Years</p>
+              </div>
+              <div class="flex space-x-4">
+              
+              <a
+                href="#projects"
+                class="px-8 py-3 border-2 border-blue-500 text-blue-500 rounded-full hover:bg-blue-500 hover:text-white transition-all transform hover:scale-105"
+              >
+                Download CV
+              </a>
+              </div>
+            </div>
+            
+          </div>
+          
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="py-20">
+      <div class="container mx-auto px-6">
+        <h2 class="text-4xl font-bold text-center mb-12 reveal">
+          Work Experience
+        </h2>
+        <div class="space-y-8">
+          <div
+            class="card-hover p-6 rounded-lg"
+            style="
+              background-color: var(--card-bg);
+              border: 1px solid var(--border-color);
+            "
+          >
+            <div class="reveal">
+              <div class="flex justify-between items-start mb-4">
+                <div>
+                  <h3 class="text-xl font-bold">Senior Full Stack Developer</h3>
+                  <p class="text-blue-500">Tech Corp Inc.</p>
+                </div>
+                <span style="color: var(--text-secondary)">2021 - Present</span>
+              </div>
+              <p style="color: var(--text-secondary)">
+                Led development of scalable web applications serving millions of
+                users. Implemented microservices architecture and improved
+                system performance by 40%.
+              </p>
+              <div class="flex flex-wrap gap-2 mt-4">
+                <span
+                  class="px-3 py-1 bg-blue-100 dark:bg-blue-900 text-blue-600 dark:text-blue-300 rounded-full text-sm"
+                  >React</span
+                >
+                <span
+                  class="px-3 py-1 bg-blue-100 dark:bg-blue-900 text-blue-600 dark:text-blue-300 rounded-full text-sm"
+                  >Node.js</span
+                >
+                <span
+                  class="px-3 py-1 bg-blue-100 dark:bg-blue-900 text-blue-600 dark:text-blue-300 rounded-full text-sm"
+                  >AWS</span
+                >
+              </div>
+            </div>
+          </div>
+
+          <div
+            class="card-hover p-6 rounded-lg"
+            style="
+              background-color: var(--card-bg);
+              border: 1px solid var(--border-color);
+            "
+          >
+            <div class="reveal">
+              <div class="flex justify-between items-start mb-4">
+                <div>
+                  <h3 class="text-xl font-bold">Frontend Developer</h3>
+                  <p class="text-blue-500">Digital Solutions Ltd.</p>
+                </div>
+                <span style="color: var(--text-secondary)">2019 - 2021</span>
+              </div>
+              <p style="color: var(--text-secondary)">
+                Developed responsive web applications using modern frameworks.
+                Collaborated with design team to implement pixel-perfect UI/UX
+                designs.
+              </p>
+              <div class="flex flex-wrap gap-2 mt-4">
+                <span
+                  class="px-3 py-1 bg-blue-100 dark:bg-blue-900 text-blue-600 dark:text-blue-300 rounded-full text-sm"
+                  >Vue.js</span
+                >
+                <span
+                  class="px-3 py-1 bg-blue-100 dark:bg-blue-900 text-blue-600 dark:text-blue-300 rounded-full text-sm"
+                  >TypeScript</span
+                >
+                <span
+                  class="px-3 py-1 bg-blue-100 dark:bg-blue-900 text-blue-600 dark:text-blue-300 rounded-full text-sm"
+                  >Sass</span
+                >
+              </div>
+            </div>
+          </div>
+
+          <div
+            class="card-hover p-6 rounded-lg"
+            style="
+              background-color: var(--card-bg);
+              border: 1px solid var(--border-color);
+            "
+          >
+            <div class="reveal">
+              <div class="flex justify-between items-start mb-4">
+                <div>
+                  <h3 class="text-xl font-bold">Junior Web Developer</h3>
+                  <p class="text-blue-500">StartUp Hub</p>
+                </div>
+                <span style="color: var(--text-secondary)">2018 - 2019</span>
+              </div>
+              <p style="color: var(--text-secondary)">
+                Built and maintained multiple client websites. Gained experience
+                in full-stack development and agile methodologies.
+              </p>
+              <div class="flex flex-wrap gap-2 mt-4">
+                <span
+                  class="px-3 py-1 bg-blue-100 dark:bg-blue-900 text-blue-600 dark:text-blue-300 rounded-full text-sm"
+                  >HTML/CSS</span
+                >
+                <span
+                  class="px-3 py-1 bg-blue-100 dark:bg-blue-900 text-blue-600 dark:text-blue-300 rounded-full text-sm"
+                  >JavaScript</span
+                >
+                <span
+                  class="px-3 py-1 bg-blue-100 dark:bg-blue-900 text-blue-600 dark:text-blue-300 rounded-full text-sm"
+                  >PHP</span
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    
+
+
+    <!-- Education Section -->
+    <section
+      id="education"
+      class="py-20"
+      style="background-color: var(--bg-secondary)"
+    >
+    
+      <div class="container mx-auto px-6">
+        <h2 class="text-4xl font-bold text-center mb-12 reveal">Education</h2>
+        <div class="grid md:grid-cols-2 gap-8">
+          <div
+            class="card-hover p-6 rounded-lg"
+            style="
+              background-color: var(--card-bg);
+              border: 1px solid var(--border-color);
+            "
+          >
+            <div class="reveal">
+              <div class="flex items-start space-x-4">
+                <div class="text-4xl text-blue-500">
+                  <i class="fas fa-graduation-cap"></i>
+                </div>
+                <div>
+                  <h3 class="text-xl font-bold">Master of Computer Science</h3>
+                  <p class="text-blue-500">Stanford University</p>
+                  <p style="color: var(--text-secondary)">2016 - 2018</p>
+                  <p class="mt-2" style="color: var(--text-secondary)">
+                    Specialized in Machine Learning and Artificial Intelligence.
+                    GPA: 3.8/4.0
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div
+            class="card-hover p-6 rounded-lg"
+            style="
+              background-color: var(--card-bg);
+              border: 1px solid var(--border-color);
+            "
+          >
+            <div class="reveal">
+              <div class="flex items-start space-x-4">
+                <div class="text-4xl text-blue-500">
+                  <i class="fas fa-university"></i>
+                </div>
+                <div>
+                  <h3 class="text-xl font-bold">
+                    Bachelor of Software Engineering
+                  </h3>
+                  <p class="text-blue-500">UC Berkeley</p>
+                  <p style="color: var(--text-secondary)">2012 - 2016</p>
+                  <p class="mt-2" style="color: var(--text-secondary)">
+                    Dean's List recipient. Active member of ACM and IEEE student
+                    chapters.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="py-20">
+      <div class="container mx-auto px-6">
+        <h2 class="text-4xl font-bold text-center mb-12 reveal">
+          Featured Projects
+        </h2>
+        <div class="grid md:grid-cols-3 gap-8">
+          <div
+            class="card-hover rounded-lg overflow-hidden"
+            style="
+              background-color: var(--card-bg);
+              border: 1px solid var(--border-color);
+            "
+          >
+            <div class="reveal">
+              <img
+                src="https://picsum.photos/seed/project1/400/250"
+                alt="Project 1"
+                class="w-full h-48 object-cover"
+              />
+              <div class="p-6">
+                <h3 class="text-xl font-bold mb-2">E-Commerce Platform</h3>
+                <p style="color: var(--text-secondary)">
+                  A full-stack e-commerce solution with real-time inventory
+                  management and payment processing.
+                </p>
+                <div class="flex flex-wrap gap-2 mt-4">
+                  <span
+                    class="px-3 py-1 bg-blue-100 dark:bg-blue-900 text-blue-600 dark:text-blue-300 rounded-full text-sm"
+                    >React</span
+                  >
+                  <span
+                    class="px-3 py-1 bg-blue-100 dark:bg-blue-900 text-blue-600 dark:text-blue-300 rounded-full text-sm"
+                    >Node.js</span
+                  >
+                  <span
+                    class="px-3 py-1 bg-blue-100 dark:bg-blue-900 text-blue-600 dark:text-blue-300 rounded-full text-sm"
+                    >MongoDB</span
+                  >
+                </div>
+                <div class="flex space-x-4 mt-4">
+                  <a href="#" class="text-blue-500 hover:text-blue-600"
+                    ><i class="fab fa-github"></i> GitHub</a
+                  >
+                  <a href="#" class="text-blue-500 hover:text-blue-600"
+                    ><i class="fas fa-external-link-alt"></i> Live Demo</a
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div
+            class="card-hover rounded-lg overflow-hidden"
+            style="
+              background-color: var(--card-bg);
+              border: 1px solid var(--border-color);
+            "
+          >
+            <div class="reveal">
+              <img
+                src="https://picsum.photos/seed/project2/400/250"
+                alt="Project 2"
+                class="w-full h-48 object-cover"
+              />
+              <div class="p-6">
+                <h3 class="text-xl font-bold mb-2">Task Management App</h3>
+                <p style="color: var(--text-secondary)">
+                  Collaborative task management application with real-time
+                  updates and team analytics.
+                </p>
+                <div class="flex flex-wrap gap-2 mt-4">
+                  <span
+                    class="px-3 py-1 bg-blue-100 dark:bg-blue-900 text-blue-600 dark:text-blue-300 rounded-full text-sm"
+                    >Vue.js</span
+                  >
+                  <span
+                    class="px-3 py-1 bg-blue-100 dark:bg-blue-900 text-blue-600 dark:text-blue-300 rounded-full text-sm"
+                    >Firebase</span
+                  >
+                  <span
+                    class="px-3 py-1 bg-blue-100 dark:bg-blue-900 text-blue-600 dark:text-blue-300 rounded-full text-sm"
+                    >Vuetify</span
+                  >
+                </div>
+                <div class="flex space-x-4 mt-4">
+                  <a href="#" class="text-blue-500 hover:text-blue-600"
+                    ><i class="fab fa-github"></i> GitHub</a
+                  >
+                  <a href="#" class="text-blue-500 hover:text-blue-600"
+                    ><i class="fas fa-external-link-alt"></i> Live Demo</a
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div
+            class="card-hover rounded-lg overflow-hidden"
+            style="
+              background-color: var(--card-bg);
+              border: 1px solid var(--border-color);
+            "
+          >
+            <div class="reveal">
+              <img
+                src="https://picsum.photos/seed/project3/400/250"
+                alt="Project 3"
+                class="w-full h-48 object-cover"
+              />
+              <div class="p-6">
+                <h3 class="text-xl font-bold mb-2">Weather Dashboard</h3>
+                <p style="color: var(--text-secondary)">
+                  Interactive weather dashboard with forecasts, maps, and
+                  historical data visualization.
+                </p>
+                <div class="flex flex-wrap gap-2 mt-4">
+                  <span
+                    class="px-3 py-1 bg-blue-100 dark:bg-blue-900 text-blue-600 dark:text-blue-300 rounded-full text-sm"
+                    >React</span
+                  >
+                  <span
+                    class="px-3 py-1 bg-blue-100 dark:bg-blue-900 text-blue-600 dark:text-blue-300 rounded-full text-sm"
+                    >D3.js</span
+                  >
+                  <span
+                    class="px-3 py-1 bg-blue-100 dark:bg-blue-900 text-blue-600 dark:text-blue-300 rounded-full text-sm"
+                    >API</span
+                  >
+                </div>
+                <div class="flex space-x-4 mt-4">
+                  <a href="#" class="text-blue-500 hover:text-blue-600"
+                    ><i class="fab fa-github"></i> GitHub</a
+                  >
+                  <a href="#" class="text-blue-500 hover:text-blue-600"
+                    ><i class="fas fa-external-link-alt"></i> Live Demo</a
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section
+      id="skills"
+      class="py-20"
+      style="background-color: var(--bg-secondary)"
+    >
+      <div class="container mx-auto px-6">
+        <h2 class="text-4xl font-bold text-center mb-12 reveal">
+          Technical Skills
+        </h2>
+        <div class="grid md:grid-cols-2 gap-8">
+          <div class="reveal">
+            <h3 class="text-2xl font-bold mb-6">Frontend Development</h3>
+            <div class="space-y-4">
+              <div>
+                <div class="flex justify-between mb-2">
+                  <span>HTML/CSS</span>
+                  <span>95%</span>
+                </div>
+                <div
+                  class="w-full bg-gray-200 dark:bg-gray-700 rounded-full h-3"
+                >
+                  <div
+                    class="skill-bar bg-blue-500 h-3 rounded-full"
+                    style="--skill-level: 95%"
+                  ></div>
+                </div>
+              </div>
+              <div>
+                <div class="flex justify-between mb-2">
+                  <span>JavaScript</span>
+                  <span>90%</span>
+                </div>
+                <div
+                  class="w-full bg-gray-200 dark:bg-gray-700 rounded-full h-3"
+                >
+                  <div
+                    class="skill-bar bg-blue-500 h-3 rounded-full"
+                    style="--skill-level: 90%"
+                  ></div>
+                </div>
+              </div>
+              <div>
+                <div class="flex justify-between mb-2">
+                  <span>React</span>
+                  <span>85%</span>
+                </div>
+                <div
+                  class="w-full bg-gray-200 dark:bg-gray-700 rounded-full h-3"
+                >
+                  <div
+                    class="skill-bar bg-blue-500 h-3 rounded-full"
+                    style="--skill-level: 85%"
+                  ></div>
+                </div>
+              </div>
+              <div>
+                <div class="flex justify-between mb-2">
+                  <span>Vue.js</span>
+                  <span>80%</span>
+                </div>
+                <div
+                  class="w-full bg-gray-200 dark:bg-gray-700 rounded-full h-3"
+                >
+                  <div
+                    class="skill-bar bg-blue-500 h-3 rounded-full"
+                    style="--skill-level: 80%"
+                  ></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="reveal">
+            <h3 class="text-2xl font-bold mb-6">Backend Development</h3>
+            <div class="space-y-4">
+              <div>
+                <div class="flex justify-between mb-2">
+                  <span>Node.js</span>
+                  <span>88%</span>
+                </div>
+                <div
+                  class="w-full bg-gray-200 dark:bg-gray-700 rounded-full h-3"
+                >
+                  <div
+                    class="skill-bar bg-blue-500 h-3 rounded-full"
+                    style="--skill-level: 88%"
+                  ></div>
+                </div>
+              </div>
+              <div>
+                <div class="flex justify-between mb-2">
+                  <span>Python</span>
+                  <span>82%</span>
+                </div>
+                <div
+                  class="w-full bg-gray-200 dark:bg-gray-700 rounded-full h-3"
+                >
+                  <div
+                    class="skill-bar bg-blue-500 h-3 rounded-full"
+                    style="--skill-level: 82%"
+                  ></div>
+                </div>
+              </div>
+              <div>
+                <div class="flex justify-between mb-2">
+                  <span>MongoDB</span>
+                  <span>85%</span>
+                </div>
+                <div
+                  class="w-full bg-gray-200 dark:bg-gray-700 rounded-full h-3"
+                >
+                  <div
+                    class="skill-bar bg-blue-500 h-3 rounded-full"
+                    style="--skill-level: 85%"
+                  ></div>
+                </div>
+              </div>
+              <div>
+                <div class="flex justify-between mb-2">
+                  <span>AWS</span>
+                  <span>75%</span>
+                </div>
+                <div
+                  class="w-full bg-gray-200 dark:bg-gray-700 rounded-full h-3"
+                >
+                  <div
+                    class="skill-bar bg-blue-500 h-3 rounded-full"
+                    style="--skill-level: 75%"
+                  ></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="mt-12 text-center reveal">
+          <h3 class="text-2xl font-bold mb-6">Other Skills</h3>
+          <div class="flex flex-wrap justify-center gap-3">
+            <span
+              class="px-4 py-2 rounded-full"
+              style="
+                background-color: var(--card-bg);
+                border: 1px solid var(--border-color);
+              "
+              >Git</span
+            >
+            <span
+              class="px-4 py-2 rounded-full"
+              style="
+                background-color: var(--card-bg);
+                border: 1px solid var(--border-color);
+              "
+              >Docker</span
+            >
+            <span
+              class="px-4 py-2 rounded-full"
+              style="
+                background-color: var(--card-bg);
+                border: 1px solid var(--border-color);
+              "
+              >CI/CD</span
+            >
+            <span
+              class="px-4 py-2 rounded-full"
+              style="
+                background-color: var(--card-bg);
+                border: 1px solid var(--border-color);
+              "
+              >REST APIs</span
+            >
+            <span
+              class="px-4 py-2 rounded-full"
+              style="
+                background-color: var(--card-bg);
+                border: 1px solid var(--border-color);
+              "
+              >GraphQL</span
+            >
+            <span
+              class="px-4 py-2 rounded-full"
+              style="
+                background-color: var(--card-bg);
+                border: 1px solid var(--border-color);
+              "
+              >TypeScript</span
+            >
+            <span
+              class="px-4 py-2 rounded-full"
+              style="
+                background-color: var(--card-bg);
+                border: 1px solid var(--border-color);
+              "
+              >Webpack</span
+            >
+            <span
+              class="px-4 py-2 rounded-full"
+              style="
+                background-color: var(--card-bg);
+                border: 1px solid var(--border-color);
+              "
+              >Jest</span
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20">
+      <div class="container mx-auto px-6">
+        <h2 class="text-4xl font-bold text-center mb-12 reveal">
+          Get In Touch
+        </h2>
+        <div class="grid md:grid-cols-2 gap-12">
+          <div class="reveal">
+            <h3 class="text-2xl font-bold mb-6">Let's Connect</h3>
+            <p class="mb-6" style="color: var(--text-secondary)">
+              I'm always interested in hearing about new projects and
+              opportunities. Whether you have a question or just want to say hi,
+              feel free to reach out!
+            </p>
+            <div class="space-y-4">
+              <div class="flex items-center space-x-4">
+                <i class="fas fa-envelope text-blue-500 text-xl"></i>
+                <span>john@example.com</span>
+              </div>
+              <div class="flex items-center space-x-4">
+                <i class="fas fa-phone text-blue-500 text-xl"></i>
+                <span>+1 (555) 123-4567</span>
+              </div>
+              <div class="flex items-center space-x-4">
+                <i class="fas fa-map-marker-alt text-blue-500 text-xl"></i>
+                <span>San Francisco, CA</span>
+              </div>
+            </div>
+            <div class="flex space-x-4 mt-8">
+              <a href="#" class="text-3xl hover:text-blue-500 transition-colors"
+                ><i class="fab fa-github"></i
+              ></a>
+              <a href="#" class="text-3xl hover:text-blue-500 transition-colors"
+                ><i class="fab fa-linkedin"></i
+              ></a>
+              <a href="#" class="text-3xl hover:text-blue-500 transition-colors"
+                ><i class="fab fa-twitter"></i
+              ></a>
+              <a href="#" class="text-3xl hover:text-blue-500 transition-colors"
+                ><i class="fab fa-instagram"></i
+              ></a>
+            </div>
+          </div>
+
+          <div class="reveal">
+            <form id="contact-form" class="space-y-4">
+              <div>
+                <label class="block mb-2 font-semibold">Name</label>
+                <input
+                  type="text"
+                  class="w-full px-4 py-2 rounded-lg border"
+                  style="
+                    background-color: var(--card-bg);
+                    border-color: var(--border-color);
+                  "
+                  required
+                />
+              </div>
+              <div>
+                <label class="block mb-2 font-semibold">Email</label>
+                <input
+                  type="email"
+                  class="w-full px-4 py-2 rounded-lg border"
+                  style="
+                    background-color: var(--card-bg);
+                    border-color: var(--border-color);
+                  "
+                  required
+                />
+              </div>
+              <div>
+                <label class="block mb-2 font-semibold">Message</label>
+                <textarea
+                  rows="5"
+                  class="w-full px-4 py-2 rounded-lg border"
+                  style="
+                    background-color: var(--card-bg);
+                    border-color: var(--border-color);
+                  "
+                  required
+                ></textarea>
+              </div>
+              <button
+                type="submit"
+                class="w-full px-6 py-3 bg-blue-500 text-white rounded-lg hover:bg-blue-600 transition-colors transform hover:scale-105"
+              >
+                Send Message
+              </button>
+            </form>
+            <div id="form-message" class="mt-4 hidden"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer
+      class="py-8 text-center"
+      style="background-color: var(--bg-secondary)"
+    >
+      <div class="container mx-auto px-6">
+        <p style="color: var(--text-secondary)">
+          &copy; 2024 John Doe. All rights reserved. Made with
+          <i class="fas fa-heart text-red-500"></i> and code.
+        </p>
+      </div>
+    </footer>
+    <script src="assets/script.js" defer></script>
+  </body>
+</html>
